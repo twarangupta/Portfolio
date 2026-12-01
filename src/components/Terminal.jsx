@@ -4,7 +4,7 @@ import './Terminal.css';
 
 const SOURCE = `const developer = {
   name: 'Twaran Gupta',
-  skills: ['React', 'Node.js', 'PostgreSQL'],
+  skills: ['LangGraph', 'FastAPI', 'Snowflake'],
   passion: 'Clean, maintainable code',
   status: 'Available for work'
 };`;
@@ -32,7 +32,7 @@ const PLACEHOLDER_QUESTIONS = [
   "what's your tech stack?",
   'tell me about SinkedIn',
   'what are you looking for next?',
-  'what did you study in college?',
+  'tell me about the mutual fund lakehouse',
 ];
 
 const TOKEN_REGEX = /(\bconst\b)|('(?:[^'\\]|\\.)*')|([{}[\],;])|([A-Za-z_$][A-Za-z0-9_$]*)(?=\s*:)/g;
@@ -69,9 +69,9 @@ function runCommand(raw, navigate) {
 
   switch (cmd) {
     case 'whoami':
-      return 'Twaran Gupta — Backend Software Engineer at ZS Associates. I build production systems for Fortune 500 enterprises, from Node.js APIs to data pipelines, with React on the frontend when needed.';
+      return 'Twaran Gupta — AI Engineer working across backend and data. I build LLM apps (RAG, Text-to-SQL, multi-agent workflows), production APIs in Node.js and FastAPI, and data pipelines on Snowflake and Databricks.';
     case 'skills':
-      return 'Node.js, Express.js, TypeScript, JavaScript, PostgreSQL, MySQL, Redis, System Design, React, Next.js, AWS, Docker';
+      return 'Python, TypeScript, LangGraph, LangChain, AWS Bedrock, RAG, pgvector, Ragas, FastAPI, Node.js, PostgreSQL, Redis, Snowflake, Databricks, dbt, AWS, Docker';
     case 'contact':
       return [
         'email:    twarangupta01@gmail.com',
