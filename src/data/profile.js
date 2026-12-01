@@ -3,7 +3,7 @@
 export const profile = {
   age: '25 (born April 14, 2001)',
   location: 'Delhi & Gurugram, India — open to relocating anywhere',
-  bio: 'A backend-leaning full-stack developer who enjoys sports, puzzles, and travel outside of work.',
+  bio: 'An AI Engineer working across backend and data: LLM apps (RAG, Text-to-SQL, multi-agent workflows), production APIs and data pipelines. Outside work, he enjoys sports, puzzles and travel.',
   workStyle: 'Prefers clean, reusable code and measurable performance improvements over quick hacks — values reliability and maintainability as much as shipping speed.',
   availability: 'Immediately available',
   workArrangement: 'Open to remote, on-site, or hybrid',
