@@ -18,23 +18,23 @@ export default function Home() {
           {/* Left: Text */}
           <div className="hero-content">
             <span className="hero-eyebrow animate-fade-up" style={{ animationDelay: '40ms' }}>
-              // Backend Software Engineer
+              // AI Engineer · Backend · Data
             </span>
 
             <h1 className="hero-title animate-fade-up" style={{ animationDelay: '120ms' }}>
               Building
               <br />
-              Backend
+              AI Systems
               <br />
-              Systems
+              On Solid
               <br />
-              That Scale
+              Data
             </h1>
 
             <p className="hero-bio animate-fade-up" style={{ animationDelay: '220ms' }}>
-              1.5+ years building backend systems in Node.js and Express —
-              from enterprise contract workflows to large-scale data pipelines
-              for Fortune 500 enterprises.
+              LLM apps with RAG, Text-to-SQL and multi-agent workflows,
+              production backends in Node.js and FastAPI, and data pipelines
+              on Snowflake and Databricks.
             </p>
 
             <div className="hero-actions animate-fade-up" style={{ animationDelay: '300ms' }}>

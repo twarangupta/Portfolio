@@ -17,5 +17,5 @@ export const profile = {
   funFacts: [
     'Won a state-level badminton championship',
   ],
-  lookingFor: 'Full-stack, backend, or frontend Software Engineer / Software Developer roles. Open to relocating anywhere.',
+  lookingFor: 'AI Engineer, Backend Engineer and Data Engineer roles, full-time or contract. Open to relocating anywhere.',
 };
